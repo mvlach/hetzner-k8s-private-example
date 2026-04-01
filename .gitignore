@@ -1,0 +1,18 @@
+.gitignore# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Terraform
+**/.terraform/
+**/terraform.tfstate
+**/terraform.tfstate.backup
+**/.terraform.lock.hcl
+
+# Generated files (contain secrets)
+**/generated/
+
+# Environment (contains token)
+.env
